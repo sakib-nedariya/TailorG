@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inter, sans-serif;
+
+}
+
+:root {
+    --primary-background-color: #F4FBE9;
+    --sec-back\icon-color: #F5F5F5;
+    --primary-text-color: #091118;
+    --sec-text\btn-color: #69A34D;
+    --button-text-color: #FFFFFF;
+    --border-left-color: #E7E8E8;
+    --box-shadow-color: 0 10px 30px rgb(0 0 0 / 10%);
+    --item-btn-back-color: #E9F1E5;
+    --plan-btn-back-color: #F0EFEF;
+    --border-color: #D6D2D2;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+    color: var(--primary-text-color);
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h2,
+h3 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+h4,
+h5 {
+    font-size: 39px;
+    font-weight: 600;
+}
+
+/*-----------------navbar-section-----------------*/
+
+.main-container {
+    background-color: var(--primary-background-color);
+    width: 100%;
+    padding: 2% 3% 0 4%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 7%;
+}
+
+.nav-logo {
+    display: flex;
+}
+
+.nav-logo img {
+    width: 50px;
+    height: 58px;
+}
+
+.nav-logo h1 {
+    font-size: 29px;
+    padding-top: 5%;
+}
+
+.nav-logo h1 p {
+    font-size: 7px;
+    font-weight: 500;
+    margin-left: 27px;
+    margin-top: -5px;
+}
+
+.navbar ul a {
+    color: var(--primary-text-color);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 17px;
+}
+
+.menubar-icon i {
+    border: 2px solid var(--sec-text\btn-color);
+    background-color: var(--sec-text\btn-color);
+    color: var(--button-text-color);
+    padding: 5px 6px;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+
+.btn button {
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    color: var(--button-text-color);
+    background: var(--sec-text\btn-color);
+    padding: 14px 32px;
+    border-radius: 25px;
+}
+
+/*-----------------hero-container-----------------*/
+.hero-container {
+    display: flex;
+}
+
+.hero-left-section {
+    display: flex;
+    width: 65%;
+}
+
+.hero-left-section-text {
+    width: 46%;
+    padding-top: 10%;
+}
+
+.hero-left-section-text p {
+    font-size: 23px;
+    line-height: 1.4em;
+}
+
+.hero-left-section-text h1 {
+    font-weight: 800;
+    padding: 4% 0 8% 0;
+    line-height: 1.3em;
+}
+
+.hero-image {
+    position: relative;
+    padding: 2% 3% 0 3%;
+    margin-top: 2%;
+    width: 500px;
+    height: 570px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+}
+
+#mobile-iner-logo {
+    position: absolute;
+    top: 30%;
+    left: 55%;
+}
+
+.hero-right-section {
+    padding-top: 2%;
+}
+
+.TailorG-numbers {
+    border-left: 2px solid var(--sec-text\btn-color);
+    padding-left: 15px;
+    margin-bottom: 40px;
+}
+
+.TailorG-numbers h2 {
+    font-size: 22px;
+    padding: 1% 0 2.5% 0;
+    color: var(--sec-text\btn-color);
+}
+
+.TailorG-numbers b {
+    font-size: 17px;
+}
+
+.TailorG-numbers p {
+    font-size: 15px;
+    padding: 1.5% 0;
+}
+
+/*-----------------Measurements-section-----------------*/
+
+.Measurements-section {
+    padding: 6% 4% 4% 4%;
+    display: flex;
+    width: 100%;
+}
+
+.measurements-content {
+    width: 26%;
+    padding-top: 5%;
+}
+
+.measurements-content .content1 {
+    padding: 3.5% 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.content1 p {
+    border-left: 3px solid var(--sec-text\btn-color);
+    padding: 2% 0 2% 5%;
+    color: var(--sec-text\btn-color);
+}
+
+.measurements-content .content {
+    padding: 4.3% 0;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.content p {
+    border-left: 3px solid var(--border-left-color);
+    padding: 2% 0 2% 5%
+}
+
+.measurements-header {
+    width: 46%;
+    padding-top: 6%;
+}
+
+.measurements-header h3 {
+    padding-bottom: 5%;
+}
+
+.measurements-header p {
+    font-size: 20px;
+    line-height: 1.6em;
+    padding-bottom: 6.5%;
+}
+
+.measurements-header a {
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--sec-text\btn-color);
+}
+
+.measurements-image {
+    height: 620px;
+    width: 310px;
+    margin-left: 70px;
+    position: relative;
+}
+
+.measurements-image img {
+    height: 100%;
+    width: 100%;
+}
+
+#image-inner-logo {
+    position: absolute;
+    top: 42%;
+    left: 35%;
+}
+
+/*-----------------management-section-----------------*/
+
+.management-section {
+    display: flex;
+    background-color: var(--sec-back\icon-color);
+    padding: 6% 4% 4% 4%;
+}
+
+.management-header-section {
+    width: 53%;
+}
+
+.management-header-section p {
+    font-size: 22px;
+    padding-bottom: 2%;
+}
+
+.management-header-section h3 {
+    width: 60%;
+}
+
+.management-items {
+    width: 47%
+}
+
+.item {
+    display: flex;
+    box-shadow: var(--box-shadow-color);
+    background-color: var(--button-text-color);
+    border-radius: 20px;
+    padding: 33px;
+    margin-bottom: 6%
+}
+
+.item img {
+    padding: 20px 23px;
+    background-color: var(--sec-back\icon-color);
+    border-radius: 15px;
+    margin-right: 20px;
+}
+
+.item-button {
+    padding: 6px 17px;
+    border-radius: 5px;
+    background-color: var(--item-btn-back-color);
+    width: fit-content;
+    margin-bottom: 15px;
+}
+
+.item-text {
+    width: 65%;
+}
+
+.item-button a {
+    color: var(--sec-text\btn-color);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.item-text h4 {
+    font-size: 19px;
+    padding-bottom: 7px;
+}
+
+.item-text p {
+    font-size: 17px;
+    line-height: 1.5em;
+}
+
+/* ----------------review-section ---------------*/
+
+.customer-review-section {
+    padding: 6% 4%;
+}
+
+.reviews {
+    display: flex;
+    gap: 4%;
+}
+
+.customer-review-section h4 {
+    font-weight: 800;
+}
+
+.review,
+.review-display {
+    width: 32%;
+    padding-top: 3%;
+}
+
+#review-icon i {
+    font-size: 8.5pc;
+    color: var(--sec-back\icon-color);
+}
+
+.review-text p {
+    font-size: 23px;
+    line-height: 1.5em;
+    font-style: italic;
+    padding-bottom: 5%;
+}
+
+.review-footer-text {
+    display: flex;
+    gap: 45px;
+}
+
+/* --------------- plan-setup-section --------------- */
+
+.plan-section {
+    display: flex;
+    background-color: var(--sec-text\btn-color);
+    padding: 6% 4%;
+}
+
+.plan-header-section {
+    width: 28%;
+}
+
+.plan-contents {
+    display: flex;
+    justify-content: space-between;
+    width: 75%;
+}
+
+.plan-header-section p {
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--button-text-color);
+}
+
+.plan-header-section h4 {
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 3%;
+    color: var(--button-text-color);
+}
+
+.plan {
+    width: 31.5%;
+    background-color: var(--button-text-color);
+    padding: 37px;
+    border-radius: 18px;
+}
+
+.plan-price {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 22px;
+}
+
+.plan-price p {
+    background-color: var(--plan-btn-back-color);
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    width: fit-content;
+}
+
+.plan-box-text a {
+    font-size: 17px;
+    font-weight: 400;
+    margin-top: 5px;
+    padding: 0%;
+}
+
+.plan-box-text h4 {
+    display: flex;
+    font-size: 23px;
+    font-weight: 700;
+    padding: 25px 0;
+}
+
+.plan-box-text p {
+    padding: 0 2% 18% 0;
+    font-size: 17px;
+    line-height: 1.5em;
+}
+
+/* ---------------footer-question-section---------------- */
+.footer-Que-form-section {
+    display: flex;
+    padding: 4%;
+}
+
+.footer-left-section {
+    width: 49%;
+    padding-top: 3%;
+}
+
+.question-section-header p {
+    font-size: 22px;
+}
+
+.question-section-header h5 {
+    font-size: 39px;
+    font-weight: 800;
+    padding: 2% 0 6.5% 0;
+}
+
+.question1 {
+    background-color: var(--sec-back\icon-color);
+    padding: 22px;
+    border-radius: 10px;
+}
+
+.question1 h5 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.question1-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.question1 p {
+    font-size: 15px;
+    line-height: 1.5em;
+    padding-top: 18px;
+}
+
+.footer-left-section i {
+    font-size: 17px;
+    padding-top: 4px;
+}
+
+.question2 {
+    background-color: var(--sec-back\icon-color);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.question2-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.question2 h5 {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.question3 {
+    background-color: var(--sec-back\icon-color);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0 55px 0;
+}
+
+.question3-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.question3 h5 {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.contact-footer h5 {
+    font-size: 21px;
+    border-top: 3px solid var(--sec-back\icon-color);
+    padding: 7% 0 2% 0;
+}
+
+.contact-footer a {
+    text-decoration: none;
+    color: var(--primary-text-color);
+}
+
+.contact-footer p {
+    font-size: 17px;
+    line-height: 1.8em;
+}
+
+.footer-form {
+    width: 40%;
+    background-color: var(--sec-back\icon-color);
+    padding: 3.5% 3%;
+    text-align: center;
+    margin-left: 11%;
+    border-radius: 20px;
+}
+
+.form-header p {
+    font-size: 21px;
+}
+
+.form-header h6 {
+    font-size: 38px;
+    font-weight: 800;
+    padding: 2.5% 0 10% 0;
+}
+
+.form-inner-information .name {
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    border-radius: 10px;
+    padding: 18px 0 18px 22px;
+    margin-bottom: 13px;
+}
+
+.form-inner-information #message-box {
+    width: 100%;
+    border: none;
+    height: 150px;
+    font-size: 15px;
+    border-radius: 10px;
+    padding: 18px 0px 0px 22px;
+    margin-bottom: 6%;
+}
+
+/* --------------footer-section---------------- */
+.footer-section {
+    padding: 4% 3% 2% 3%;
+}
+
+.footer-logo-section {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 4%;
+}
+
+.footer-main-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom-left-section,
+.footer-bottom-right-section,
+.footer-bottom-mid-section {
+    width: 25%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-main-section a {
+    text-decoration: none;
+    font-size: 15px;
+    color: var(--primary-text-color);
+}

@@ -1,0 +1,686 @@
+@media screen and (max-width:1500px) {
+    .main-container {
+        padding: 2% 2% 0 3%;
+    }
+
+    .hero-left-section-text p {
+        font-size: 22px;
+    }
+
+    .Measurements-section,
+    .customer-review-section,
+    .plan-section,
+    .footer-Que-form-section {
+        padding: 4% 3% 4% 3%;
+    }
+
+    .management-section {
+        padding: 4% 3% 2% 3%;
+    }
+
+    .plan {
+        width: 32%;
+    }
+
+}
+
+@media screen and (min-width:767px) {
+    .menubar-icon {
+        display: none;
+    }
+}
+
+@media screen and (max-width:1025px) {
+
+    h3,
+    h4 {
+        font-size: 35px;
+    }
+
+    .hero-left-section,
+    .plan-header-section {
+        width: 100%;
+    }
+
+    .navbar {
+        padding-bottom: 5%;
+    }
+
+    .main-container {
+        padding: 2% 3% 0% 3%;
+    }
+
+    .ul a {
+        font-size: 13px;
+    }
+
+
+    .btn button {
+        padding: 11px 22px;
+    }
+
+    .hero-container {
+        display: block;
+    }
+
+    .hero-left-section-text {
+        padding: 18% 0 0 2%;
+    }
+
+    .hero-right-section {
+        display: flex;
+        background-color: #e9f6d5;
+        padding: 5% 3% 0% 3%;
+        border-radius: 15px;
+    }
+
+    .Measurements-section {
+        padding: 1% 3% 6% 5.5%;
+    }
+
+    .measurements-content {
+        width: 35%;
+    }
+
+    .measurements-content .content {
+        padding: 3.3% 0;
+    }
+
+    .measurements-header {
+        width: 60%;
+    }
+
+    .measurements-header p {
+        font-size: 18px;
+    }
+
+    .measurements-image {
+        display: none;
+    }
+
+    .management-header-section h3,
+    .item-text {
+        width: 75%;
+    }
+
+    .management-section {
+        padding: 4% 3% 1% 3%;
+    }
+
+    .management-header-section {
+        width: 43%;
+    }
+
+    .management-items {
+        width: 57%;
+    }
+
+    .item {
+        padding: 22px;
+    }
+
+    .item-text p {
+        line-height: 1.3em;
+    }
+
+    .reviews {
+        gap: 2%;
+    }
+
+    #review-icon i {
+        font-size: 5.7pc;
+    }
+
+    .review-text p {
+        font-size: 17px;
+    }
+
+    .review-footer-text {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .plan-section {
+        display: block;
+    }
+
+    .plan-header-section h4 {
+        font-size: 37px;
+        padding: 0;
+        padding-bottom: 4%;
+    }
+
+    .plan-contents {
+        width: 100%;
+    }
+
+    .plan {
+        padding: 30px;
+    }
+
+    .plan-box-text p {
+        padding: 0 1% 12% 0;
+    }
+
+    .question-section-header h5 {
+        font-size: 35px;
+    }
+
+    .footer-left-section {
+        width: 55%;
+    }
+
+    .footer-form {
+        width: 40%;
+        margin-left: 10%;
+    }
+
+    .question1 h5,
+    .question2 h5,
+    .question3 h5 {
+        font-size: 15px;
+    }
+
+    .question1 p {
+        font-size: 14px;
+    }
+
+    .footer-left-section i {
+        padding-top: 2px;
+    }
+
+    .form-inner-information .name {
+        padding: 15px 0 15px 22px;
+    }
+
+    .form-header h6 {
+        font-size: 31px;
+    }
+
+    .footer-bottom-left-section,
+    .footer-bottom-right-section {
+        width: 30%;
+    }
+
+    .footer-main-section a {
+        font-size: 13px;
+    }
+
+}
+
+@media screen and (max-width:821px) {
+
+    h3,
+    h4 {
+        font-size: 32px;
+    }
+
+
+    .main-container {
+        padding: 2% 2% 0% 2%;
+    }
+
+    .main-container .btn {
+        display: none;
+    }
+
+    .navbar {
+        padding-right: 3%;
+    }
+
+    .btn button {
+        font-size: 14px;
+    }
+
+    .hero-image {
+        padding: 2% 0% 0 2%;
+        width: 380px;
+        height: 450px;
+    }
+
+    .hero-left-section-text {
+        width: 55%;
+        padding: 15% 0 0 3%;
+    }
+
+    .hero-left-section-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-left-section-text p {
+        font-size: 19px;
+    }
+
+    .TailorG-numbers b {
+        font-size: 14px;
+    }
+
+    .TailorG-numbers p {
+        font-size: 13px
+    }
+
+    .Measurements-section {
+        padding: 1% 4% 6% 4%;
+    }
+
+    .measurements-content {
+        width: 40%;
+    }
+
+    .measurements-header h3 {
+        padding-bottom: 4%;
+    }
+
+    .measurements-content p {
+        font-size: 15px;
+        line-height: 1.5em;
+    }
+
+    .management-header-section {
+        width: 40%;
+    }
+
+    .management-items {
+        width: 60%;
+    }
+
+    .measurements-header p,
+    .measurements-header a {
+        font-size: 15px;
+    }
+
+    .management-section {
+        padding: 6% 4% 2% 4%;
+    }
+
+    .management-section p,
+    .question-section-header p {
+        font-size: 19px;
+    }
+
+    .item {
+        padding: 18px;
+        border-radius: 15px;
+    }
+
+    .item img {
+        margin-right: 15px;
+        padding: 15px 17px;
+    }
+
+    .item-text {
+        width: 80%;
+    }
+
+    .item-button {
+        padding: 4px 12px;
+        margin-bottom: 10px;
+    }
+
+    .item-text h4 {
+        font-size: 17px;
+    }
+
+    .item-text p {
+        font-size: 14px;
+    }
+
+    .review-display {
+        display: none;
+    }
+
+    .review {
+        width: 50%;
+    }
+
+    .plan-header-section p {
+        font-size: 19px;
+    }
+
+    .plan-header-section h4,
+    .question-section-header h5 {
+        font-size: 32px;
+    }
+
+    .plan {
+        padding: 18px;
+    }
+
+    .plan-price p {
+        font-size: 13px;
+        padding: 5px 15px
+    }
+
+    .footer-Que-form-section {
+        display: block;
+    }
+
+    .question-section-header h5 {
+        padding: 0.5% 0 4% 0;
+    }
+
+    .footer-left-section {
+        width: 100%;
+    }
+
+    .plan-box-text h4 {
+        padding: 18px 0;
+    }
+
+    .plan-box-text p {
+        font-size: 14px;
+    }
+
+    .contact-footer p {
+        font-size: 15px;
+    }
+
+    .form-header h6 {
+        padding: 1% 0 6% 0;
+    }
+
+    .footer-form {
+        margin: 5% 4%;
+        width: 92%;
+        padding: 3.5% 3% 3.5% 4%;
+    }
+
+    .form-inner-information #message-box {
+        width: 98%;
+        margin-right: 10%;
+    }
+
+    .form-inner-information .name {
+        width: 48%;
+        float: left;
+        margin: 0 12px 12px 0;
+    }
+
+    .footer-logo-section img {
+        width: 100px;
+    }
+
+    .footer-section {
+        padding: 0% 3% 2% 3%;
+        ;
+    }
+
+    .footer-bottom-mid-section {
+        display: none;
+    }
+
+    .footer-bottom-left-section,
+    .footer-bottom-right-section {
+        width: 40%;
+    }
+
+}
+
+@media screen and (max-width:426px) {
+
+    .hero-left-section-text,
+    .measurements-content,
+    .measurements-header,
+    .management-header-section,
+    .management-items,
+    .management-header-section h3,
+    .review {
+        width: 100%;
+    }
+
+    .hero-left-section,
+    .hero-right-section,
+    .Measurements-section,
+    .management-section,
+    .reviews,
+    .plan-contents,
+    .footer-main-section {
+        display: block;
+    }
+
+    .management-header-section,
+    .hero-left-section-text,
+    .customer-review-section,
+    .plan-header-section,
+    .question-section-header {
+        text-align: center;
+    }
+
+    .main-container {
+        padding: 2% 1% 0% 1%;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .nav-logo {
+        padding-left: 8px;
+    }
+
+    .hero-left-section-text {
+        padding: 10% 0 0 0%;
+    }
+
+    .hero-left-section-text h1 {
+        font-size: 38px;
+        padding: 2% 0 5% 0;
+    }
+
+    .hero-image {
+        width: 400px;
+        height: 485px;
+        padding: 2% 0% 0 0%;
+    }
+
+    .hero-right-section {
+        padding: 5% 1% 1% 1%;
+        border-radius: 0px;
+    }
+
+    .TailorG-numbers {
+        padding-left: 6px;
+        margin-bottom: 25px;
+    }
+
+    .TailorG-numbers h2 {
+        font-size: 20px;
+    }
+
+    .Measurements-section {
+        padding: 4% 2% 8% 2%;
+    }
+
+    .measurements-content {
+        padding-top: 5px;
+    }
+
+    .measurements-header p {
+        padding-bottom: 3%;
+    }
+
+    .measurements-content .content1,
+    .measurements-content .content {
+        padding: 1.5% 0;
+        font-size: 15px;
+    }
+
+    .measurements-content p {
+        line-height: 1.2em;
+    }
+
+    .measurements-header {
+        padding-top: 5%;
+    }
+
+    .content p,
+    .content1 p {
+        padding: 2% 0 2% 2%;
+    }
+
+    .management-section {
+        padding: 4% 2% 10% 2%;
+    }
+
+    .item {
+        margin: 5% 0 0 5%;
+    }
+
+    .management-items,
+    .plan {
+        width: 95%;
+    }
+
+    .customer-review-section {
+        padding: 6% 1% 10% 1%;
+    }
+
+    .review-text p {
+        font-size: 15px;
+        padding-bottom: 3%;
+    }
+
+    .review-footer-text {
+        justify-content: center;
+    }
+
+    .plan {
+        padding: 20px;
+        margin: 0 0 5% 2.5%;
+    }
+
+    .plan-price {
+        padding-bottom: 10px;
+    }
+
+    .plan-box-text p {
+        padding: 0 1% 4% 0;
+    }
+
+    .plan-box-text h4 {
+        padding: 12px 0;
+    }
+
+    .footer-Que-form-section {
+        padding: 4% 2% 4% 2%;
+    }
+
+    .contact-footer {
+        padding-left: 20px;
+    }
+
+    .form-inner-information .name {
+        width: 98%;
+    }
+
+    .footer-bottom-left-section {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .footer-bottom-right-section {
+        padding-left: 45px;
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:376px) {
+
+    .main-container {
+        padding: 3% 0 0 0;
+    }
+
+    .hero-image {
+        width: 360px;
+        height: 450px;
+        padding: 0%;
+    }
+
+    .hero-right-section {
+        padding: 5% 1% 1% 3%;
+    }
+
+    .menubar-icon {
+        padding-right: 5px;
+    }
+
+    .Measurements-section {
+        padding: 4% 1% 8% 3%;
+    }
+
+    #mobile-iner-logo {
+        top: 28%;
+        left: 53.5%;
+    }
+
+    .contact-footer {
+        padding-left: 10px;
+    }
+
+    .contact-footer p {
+        font-size: 14px;
+    }
+
+    .footer-bottom-right-section {
+        width: 95%;
+        padding-left: 5%;
+    }
+
+}
+
+@media screen and (max-width:321px) {
+
+    h3,
+    h4,
+    .plan-header-section h4,
+    .question-section-header h5{
+        font-size: 29px;
+    }
+
+    .hero-image {
+        width: 315px;
+        height: 405px;
+    }
+
+    .hero-left-section-text p {
+        font-size: 17px;
+    }
+
+    .hero-left-section-text h1 {
+        font-size: 34px;
+    }
+
+    .footer-main-section a {
+        font-size: 12px;
+    }
+
+    #mobile-iner-logo {
+        top: 28%;
+        left: 51.5%;
+    }
+
+    .contact-footer {
+        padding-left: 3px;
+    }
+
+    .footer-Que-form-section {
+        padding: 4% 1% 4% 1%;
+    }
+
+    .contact-footer p {
+        font-size: 13px
+    }
+
+    .form-header h6{
+        font-size: 25px;
+    }
+
+    .form-header p {
+        font-size: 18px;
+    }
+
+    .footer-main-section a {
+        font-size: 12px;
+    }
+
+}
